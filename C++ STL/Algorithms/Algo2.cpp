@@ -14,6 +14,13 @@ int algo(){
     do{
         cout<<s<<endl;
     } while(next_permutation(s.begin(), s.end()));
+
+    int a[] = {79,56,82,37,753,249,904,937};
+    int n = sizeof(a)/sizeof(a[0]);
+    int max = *max_element(a, a+n);
+    cout << "Maximum element in the array " << a << " is: " << max << endl;
+    int min = *min_element(a, a+n);
+    cout << "Minimum element in the array " << a << " is: " << min << endl;
 }
 
 int main(){
