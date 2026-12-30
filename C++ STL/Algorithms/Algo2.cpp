@@ -3,8 +3,8 @@ using namespace std;
 
 int algo(){
     int num1=10;
-    int cnt = __builtin_popcount(num1);
-    cout << "Number of set bits in " << num1 << " is " << cnt << endl;
+    int cnt1 = __builtin_popcount(num1);
+    cout << "Number of set bits in " << num1 << " is " << cnt1 << endl;
 
     long long num2 = 1234567890123456789;
     int cnt2 = __builtin_popcountll(num2);
